@@ -1,0 +1,10 @@
+path: C:/Users/DELL/Desktop/yolo/dataset-splitM
+train: C:/DELL/Desktop/yolo/dataset-splitM/Training/images
+val: C:/DELL/Desktop/yolo/dataset-splitM/Testing/images
+
+nc: 1  # Number of classes (1 for camouflaged object detection)
+names: ["camouflaged_object"]
+
+# Paths to segmentation masks
+train_masks: C:/DELL/Desktop/yolo/dataset-splitM/Training/GT
+val_masks: C:/DELL/Desktop/yolo/dataset-splitM/Testing/GT
